@@ -139,6 +139,8 @@ table{border-collapse:collapse;width:100%;font-size:15px}th,td{padding:8px;borde
 .ctl button[aria-current=true]{background:var(--acc);border-color:var(--acc);color:#000}
 .tl{flex:1 1 120px;height:6px;background:#1a2a8a;border-radius:4px;overflow:hidden}.tl i{display:block;height:100%;width:0;background:var(--acc)}
 .sc{opacity:0;transition:opacity .5s}.sc.on{opacity:1}
+.sc.on .pulse{animation:pu 1s ease-in-out infinite alternate}@keyframes pu{from{opacity:.35}to{opacity:1}}
+.screen svg{aspect-ratio:16/9!important}
 .sc.on .draw{animation:dr 1.6s ease forwards}@keyframes dr{from{stroke-dashoffset:300}to{stroke-dashoffset:0}}
 .sc.on .pop{animation:pp .6s .9s both}@keyframes pp{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
 .sc.on .wrapband{animation:wb 1.8s .3s both}@keyframes wb{from{opacity:0;transform:translateX(160px)}to{opacity:1;transform:none}}
@@ -158,49 +160,24 @@ table{border-collapse:collapse;width:100%;font-size:15px}th,td{padding:8px;borde
   <p class="lead">رسم متحرك خفيف يشتغل داخل الصفحة بدون تحميل، فبيناسب الإنترنت الضعيف. اضغط تشغيل أو انتقل للخطوة اللي بدك ياها.</p>
   <div class="vid">
     <div class="screen">
-      <svg viewBox="0 0 640 400" role="img" aria-label="رسم متحرك لخطوات قياس محيط منتصف الذراع">
-        <defs>
-          <linearGradient id="skin" x1="0" x2="1"><stop offset="0" stop-color="#c98f6b"/><stop offset=".55" stop-color="#e2ad88"/><stop offset="1" stop-color="#b97d5a"/></linearGradient>
-          <linearGradient id="shirt" x1="0" x2="1"><stop offset="0" stop-color="#5d8fb8"/><stop offset="1" stop-color="#7fb0d6"/></linearGradient>
-          <g id="arm">
-            <path d="M250 40 C250 20 390 20 390 40 L392 110 L248 110Z" fill="url(#shirt)"/>
-            <path d="M262 100 C258 180 262 260 272 330 L338 330 C346 260 352 180 348 100Z" fill="url(#skin)"/>
-            <ellipse cx="305" cy="336" rx="36" ry="12" fill="#b97d5a"/>
-            <path d="M268 130 C275 200 275 260 282 320" stroke="#a96d4c" stroke-width="3" fill="none" opacity=".35"/>
-          </g>
-        </defs>
-        <rect width="640" height="400" fill="#001280"/>
-        <circle cx="320" cy="210" r="190" fill="#0a1f8f"/>
-
+      <svg viewBox="0 0 1920 1080" role="img" aria-label="رسوم توضيحية متحركة لخطوات قياس محيط منتصف الذراع وفحص الوذمة">
+        <rect width="1920" height="1080" fill="#001280"/>
         <g class="sc" data-s="0">
-          <use href="#arm"/>
-          <circle cx="300" cy="96" r="8" fill="#fff"/><circle cx="305" cy="326" r="8" fill="#fff"/>
-          <path class="draw" d="M300 96 L305 326" stroke="#F6B80F" stroke-width="4" stroke-dasharray="300" stroke-dashoffset="300" fill="none"/>
-          <g class="pop" style="transform-origin:302px 211px"><circle cx="302" cy="211" r="11" fill="#D40E3E" stroke="#fff" stroke-width="3"/></g>
-          <g font-family="IBM Plex Sans Arabic" font-size="18" fill="#fff">
-            <text x="415" y="100">رأس الكتف</text><line x1="410" y1="95" x2="312" y2="96" stroke="#fff" stroke-opacity=".5"/>
-            <text x="415" y="330">المرفق</text><line x1="410" y1="325" x2="317" y2="326" stroke="#fff" stroke-opacity=".5"/>
-            <text class="pop" x="70" y="216" fill="#F6B80F" font-weight="600">نقطة المنتصف</text><line class="pop" x1="185" y1="211" x2="288" y2="211" stroke="#F6B80F"/>
-          </g>
+          <image href="img/vA.webp" width="1920" height="1080"/>
+          <path class="draw" d="M993 526 L1010 818" stroke="#F6B80F" stroke-width="16" stroke-linecap="round" stroke-dasharray="300" stroke-dashoffset="300" fill="none"/>
+          <g class="pop" style="transform-origin:993px 526px"><circle cx="993" cy="526" r="20" fill="#D40E3E" stroke="#fff" stroke-width="7"/></g>
+          <g class="pop" style="transform-origin:1010px 818px"><circle cx="1010" cy="818" r="20" fill="#D40E3E" stroke="#fff" stroke-width="7"/></g>
+          <g class="fadein d1"><line x1="1015" y1="520" x2="1090" y2="470" stroke="#001280" stroke-width="5"/><rect x="1090" y="420" width="330" height="88" rx="44" fill="#001280"/><text x="1255.0" y="479" fill="#fff" font-family="Readex Pro" font-size="44" font-weight="600" text-anchor="middle">رأس الكتف</text></g>
+          <g class="fadein d2"><line x1="1032" y1="822" x2="1090" y2="870" stroke="#001280" stroke-width="5"/><rect x="1090" y="830" width="250" height="88" rx="44" fill="#001280"/><text x="1215.0" y="889" fill="#fff" font-family="Readex Pro" font-size="44" font-weight="600" text-anchor="middle">المرفق</text></g>
+          <g class="fadein d3"><circle cx="1002" cy="672" r="30" fill="none" stroke="#00A5B3" stroke-width="10"/><circle cx="1002" cy="672" r="11" fill="#00A5B3"/><line x1="1034" y1="672" x2="1090" y2="672" stroke="#00A5B3" stroke-width="5"/><rect x="1090" y="628" width="360" height="88" rx="44" fill="#00A5B3"/><text x="1270.0" y="687" fill="#fff" font-family="Readex Pro" font-size="44" font-weight="600" text-anchor="middle">نقطة المنتصف</text></g>
         </g>
-
         <g class="sc" data-s="1">
-          <use href="#arm"/>
-          <g class="wrapband">
-            <path d="M258 200 Q305 228 352 200 L352 222 Q305 250 258 222Z" fill="#2e8b4e"/>
-            <path d="M258 200 Q282 214 300 216 L300 238 Q282 236 258 222Z" fill="#D40E3E"/>
-            <path d="M300 216 Q310 216 318 215 L318 237 Q310 238 300 238Z" fill="#F6B80F"/>
-            <path d="M352 205 L470 190 L470 214 L352 226Z" fill="#2e8b4e"/>
-            <rect x="290" y="210" width="30" height="20" rx="3" fill="none" stroke="#fff" stroke-width="3"/>
-          </g>
-          <g font-family="IBM Plex Sans Arabic" font-size="18" fill="#fff">
-            <text x="60" y="90" class="fadein d1">الذراع اليسرى، مرتخية</text>
-            <text x="60" y="118" class="fadein d2">الشريط ملاصق للجلد</text>
-            <text x="60" y="146" class="fadein d3" fill="#F6B80F">بدون شدّ وبدون ارتخاء</text>
-          </g>
+          <image href="img/vB.webp" width="1920" height="1080"/>
+          <g class="pop" style="transform-origin:952px 612px"><ellipse cx="952" cy="612" rx="118" ry="62" fill="none" stroke="#F6B80F" stroke-width="10"/></g>
+          <g class="fadein d2"><line x1="1050" y1="650" x2="1090" y2="730" stroke="#001280" stroke-width="5"/><rect x="1060" y="730" width="420" height="88" rx="44" fill="#001280"/><text x="1270.0" y="789" fill="#fff" font-family="Readex Pro" font-size="44" font-weight="600" text-anchor="middle">على نقطة المنتصف</text></g>
+          <g class="fadein d3"><rect x="1250" y="250" width="560" height="88" rx="44" fill="#00A5B3"/><text x="1530.0" y="309" fill="#fff" font-family="Readex Pro" font-size="44" font-weight="600" text-anchor="middle">ذراع مرتخية · شريط أفقي</text></g>
         </g>
-
-        <g class="sc" data-s="2">
+        <g class="sc" data-s="2"><g transform="translate(0 -60) scale(3)">
           <clipPath id="tapeclip"><rect x="40" y="140" width="560" height="110" rx="14"/></clipPath><rect x="40" y="140" width="560" height="110" rx="14" fill="#000b55"/>
           <g clip-path="url(#tapeclip)"><g class="slide">
             <rect x="60" y="165" width="250" height="60" fill="#D40E3E"/>
@@ -216,24 +193,17 @@ table{border-collapse:collapse;width:100%;font-size:15px}th,td{padding:8px;borde
             <text x="360" y="300" font-size="22" class="fadein d3">القراءة: <tspan fill="#F6B80F" font-weight="600">11.8 سم = 118 ملم</tspan></text>
             <text x="360" y="330" font-size="17" class="fadein d3" opacity=".85">اقرأ اللون والرقم من داخل النافذة</text>
           </g>
-        </g>
-
-        <g class="sc" data-s="3" font-family="IBM Plex Sans Arabic" text-anchor="middle">
+        </g></g>
+        <g class="sc" data-s="3" font-family="IBM Plex Sans Arabic" text-anchor="middle"><g transform="translate(0 -60) scale(3)">
           <g class="fadein d1"><rect x="40" y="90" width="175" height="210" rx="16" fill="#D40E3E"/><text x="127" y="140" fill="#fff" font-size="22" font-weight="600">أحمر</text><text x="127" y="180" fill="#fff" font-size="20">أقل من 115</text><text x="127" y="220" fill="#fff" font-size="16">حاد شديد SAM</text><text x="127" y="260" fill="#fff" font-size="15">إحالة للعلاج OTP</text></g>
           <g class="fadein d2"><rect x="232" y="90" width="175" height="210" rx="16" fill="#F6B80F"/><text x="320" y="140" fill="#1a1a1a" font-size="22" font-weight="600">أصفر</text><text x="320" y="180" fill="#1a1a1a" font-size="20">115 – 124</text><text x="320" y="220" fill="#1a1a1a" font-size="16">حاد متوسط MAM</text><text x="320" y="260" fill="#1a1a1a" font-size="15">إحالة للتكميلي TSFP</text></g>
           <g class="fadein d3"><rect x="424" y="90" width="175" height="210" rx="16" fill="#2e8b4e"/><text x="512" y="140" fill="#fff" font-size="22" font-weight="600">أخضر</text><text x="512" y="180" fill="#fff" font-size="20">125 فأكثر</text><text x="512" y="220" fill="#fff" font-size="16">طبيعي</text><text x="512" y="260" fill="#fff" font-size="15">إرشاد ومتابعة دورية</text></g>
           <text x="320" y="345" fill="#F6B80F" font-size="17" class="fadein d3">بالملم · وأي وذمة ثنائية = SAM مهما كان اللون</text>
-        </g>
-
-        <g class="sc" data-s="4" font-family="IBM Plex Sans Arabic" text-anchor="middle">
-          <rect x="120" y="70" width="400" height="260" rx="20" fill="#000b55"/>
-          <g fill="#fff" font-size="20">
-            <text x="320" y="120" class="fadein d1" font-weight="600" fill="#F6B80F">فحص الوذمة</text>
-            <text x="320" y="170" class="fadein d1">اضغط بالإبهامين على ظهر القدمين</text>
-            <text x="320" y="210" class="fadein d2">عُدّ: ألف ومية واحد، اتنين، تلاتة</text>
-            <text x="320" y="250" class="fadein d3">إذا ضلّت الحفرة بالقدمين = وذمة ثنائية</text>
-            <text x="320" y="292" class="fadein d3" fill="#ff7a96" font-weight="600">إحالة فورية</text>
-          </g>
+        </g></g>
+        <g class="sc" data-s="4">
+          <image href="img/vC.webp" width="1920" height="1080"/>
+          <g class="pulse"><circle cx="471" cy="557" r="70" fill="none" stroke="#F6B80F" stroke-width="10"/><circle cx="781" cy="557" r="70" fill="none" stroke="#F6B80F" stroke-width="10"/></g>
+          <g class="pop" style="transform-origin:1350px 330px"><circle cx="1350" cy="330" r="190" fill="#fff"/><clipPath id="pitc"><circle cx="1350" cy="330" r="178"/></clipPath><g clip-path="url(#pitc)"><rect x="1160" y="140" width="380" height="380" fill="#e2ad88"/><ellipse cx="1350" cy="330" rx="58" ry="42" fill="#9a5f42" opacity=".55"/><ellipse cx="1342" cy="320" rx="38" ry="25" fill="#7d4a33" opacity=".5"/></g><circle cx="1350" cy="330" r="178" fill="none" stroke="#D40E3E" stroke-width="10"/><rect x="1170" y="545" width="360" height="88" rx="44" fill="#D40E3E"/><text x="1350.0" y="604" fill="#fff" font-family="Readex Pro" font-size="44" font-weight="600" text-anchor="middle">الحفرة بقيت</text></g>
         </g>
       </svg>
       <div class="cap" aria-live="polite" id="vCap"></div>
@@ -253,15 +223,20 @@ table{border-collapse:collapse;width:100%;font-size:15px}th,td{padding:8px;borde
   </div>
 
   <div class="tapes">
-    <h3>أنواع الشريط اللي ممكن تلاقيها في الميدان</h3>
+    <h3>الشريط المعتمد في التدريب</h3>
+    <p class="lead">نعتمد شريطاً واحداً فقط: <b>شريط MUAC للأطفال من يونيسف (الرقم S0145620، مواصفات أيار 2020)</b>، وهو الشريط المطابق لمعايير منظمة الصحة العالمية للأطفال من 6 إلى 59 شهراً.</p>
     <div class="scroll"><table class="stack">
-      <thead><tr><th>الشريط</th><th>القفل والقراءة</th><th>العرض</th><th>سلّم بالملم</th><th>نقاط القطع</th><th>ملاحظة للفريق</th></tr></thead>
+      <thead><tr><th>البند</th><th>المواصفة</th></tr></thead>
       <tbody>
-        <tr><td><b>يونيسف القياسي (2009)</b></td><td>نافذة واحدة</td><td>ضيّق</td><td>نعم</td><td>115 و125 ملم</td><td>التعليمات بورقة منفصلة</td></tr>
-        <tr><td><b>يونيسف 2020</b></td><td>قفل بفتحتين مع نافذة</td><td>عريض</td><td>نعم</td><td>115 و125 ملم</td><td>التعليمات مطبوعة على ظهره، وأول توزيع له كان في منطقتنا</td></tr>
-        <tr><td><b>شريط MAMI</b></td><td>قفل بثلاث فتحات</td><td>عريض</td><td>لا</td><td>115 و125 ملم</td><td>بيعطي لون بس، فبتسجّل اللون مش رقم</td></tr>
+        <tr><td><b>الألوان</b></td><td><span class="sw" style="background:var(--red)"></span>أحمر من 0 إلى 11.5 سم · <span class="sw" style="background:var(--yel)"></span>أصفر من 11.5 إلى 12.5 سم · <span class="sw" style="background:var(--grn)"></span>أخضر من 12.5 إلى 26.5 سم</td></tr>
+        <tr><td><b>التدريج</b></td><td>بالمليمتر (دقة 1 ملم)، حتى 26.5 سم</td></tr>
+        <tr><td><b>نقاط القطع</b></td><td>115 ملم و125 ملم</td></tr>
+        <tr><td><b>الفئة</b></td><td>الأطفال من 6 إلى 59 شهراً. لا يُستخدم للرضّع أقل من 6 أشهر</td></tr>
+        <tr><td><b>ظهر الشريط</b></td><td>تعليمات مكتوبة ورسوم لطريقة تحديد المنتصف بالشريط نفسه</td></tr>
+        <tr><td><b>الاستخدام</b></td><td>للكشف والإحالة والقبول في برامج العلاج، وليس للمسوح التغذوية</td></tr>
       </tbody>
     </table></div>
+    <p class="note">إذا وصلتك أشرطة قديمة (حدّ الأحمر فيها 11 سم بدل 11.5 سم)، لا تستخدمها، وأبلغ مسؤولك.</p>
   </div>
 </div></section>
 
@@ -502,11 +477,11 @@ document.getElementById('need').addEventListener('click',e=>{const a=e.target.cl
 upd();
 
 // ---- MUAC video ----
-const VS=[['الخطوة ١','حدّد نقطة المنتصف بين رأس الكتف والمرفق على الذراع اليسرى، والذراع مثنية 90 درجة. ضع علامة صغيرة بالقلم.'],
-['الخطوة ٢','أنزل الذراع مرتخية، ولفّ الشريط حول نقطة المنتصف. يكون ملاصق للجلد بدون ما يضغط اللحم وبدون فراغ.'],
+const VS=[['الخطوة ١','ثنِ ذراع الطفل اليسرى بزاوية قائمة، وضع طرف الشريط عند رأس الكتف وقِس حتى المرفق. احسب منتصف المسافة وضع علامة صغيرة بالقلم.'],
+['الخطوة ٢','أنزل الذراع مرتخية بجانب الجسم، ولفّ الشريط حول نقطة المنتصف، وأدخل طرفه في الفتحة. الشريط أفقي وملاصق للجلد، لا مشدود ولا مرتخٍ.'],
 ['الخطوة ٣','اقرأ القيمة من داخل النافذة لأقرب ملم، وسجّلها بالملم. هون القراءة 11.8 سم يعني 118 ملم.'],
-['الخطوة ٤','فسّر النتيجة: أحمر أقل من 115 ملم، أصفر من 115 إلى 124، أخضر 125 فأكثر.'],
-['الخطوة ٥','افحص الوذمة دايماً مع MUAC. الوذمة الثنائية تعني سوء تغذية حاد شديد وإحالة فورية مهما كان اللون.']];
+['الخطوة ٤','فسّر النتيجة: أحمر أقل من 115 ملم، أصفر من 115 إلى أقل من 125، أخضر 125 فأكثر.'],
+['الخطوة ٥','افحص الوذمة مع كل قياس: اضغط بالإبهامين على ظهر القدمين ثلاث ثوانٍ. إذا بقيت الحفرة في القدمين فهي وذمة ثنائية: سوء تغذية حاد شديد وإحالة فورية مهما كان اللون.']];
 const scs=[...document.querySelectorAll('.sc')],vCap=document.getElementById('vCap'),vBar=document.getElementById('vBar'),vPlay=document.getElementById('vPlay'),vSteps=document.getElementById('vSteps');
 vSteps.innerHTML=VS.map((v,i)=>`<button type="button" data-i="${i}" aria-label="${v[0]}">${i+1}</button>`).join('');
 const DUR=6500;let vi=0,playing=false,vTimer=null,t0=0,raf=0;
