@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>نُموّ — مركز تدريب التغذية</title>
+<meta name="claude:search" content="منصة تدريب عربية لطواقم التغذية بعنوان نُموّ، فيها فيديو متحرك لاستخدام شريط MUAC وحاسبة Z-score حسب معايير منظمة الصحة العالمية. فيها أربع وحدات تدريبية عن قياسات MUAC والوزن والطول، وإدارة سوء التغذية الحاد CMAM، وتغذية الرضع وصغار الأطفال IYCF، والإحالة وتعبئة النماذج، مع اختبارات قصيرة وشهادة إتمام. تضم مسارات حسب الفئة، وحقيبة للمدرّب لبناء برنامج الجلسات. تصميم أخضر هادئ بشريط قياس ملوّن.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Readex+Pro:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: هادئ، عملي، ميداني — كدليل تدريب مطبوع يستعمله الفريق يومياً
+   PICTURE: رسومات توضيحية مولّدة بنفس الأسلوب واللوحة لكل وحدة
+   IDEA: الهوية اللونية المعتمدة (كحلي/أزرق/تركوازي، أصفر وأحمر للتأكيد) + شريط قياس MUAC بألوانه الثلاثة يتحول إلى نبتة تنمو
+   PICTURE: حلقة MUAC ملوّنة (أخضر/أصفر/أحمر) تخرج منها نبتة
+   COLOUR+TYPE: أخضر عميق مسيطر، رملي داعم، برتقالي حاد؛ Readex Pro للعناوين + IBM Plex Sans Arabic
+   LAYOUT: شريط تنقل، بطل كامل العرض، مسارات، وحدات، مكتبة، حقيبة مدرّب، شهادة */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#080d26);--ink:light-dark(#000000,#e9edf7);--mute:light-dark(#4a5368,#a3acc4);--g:light-dark(#005EB8,#5aa2e6);--gd:#001280;--sand:light-dark(#f1f4fa,#0f1838);--line:light-dark(#dde3ee,#26315c);--acc:#F6B80F;--red:#D40E3E;--yel:#F6B80F;--grn:#2e8b4e;--card:light-dark(#ffffff,#0e1534)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Readex Pro","IBM Plex Sans Arabic",sans-serif;line-height:1.2;text-wrap:balance;margin:0 0 .5em}
+h2{font-size:clamp(26px,3.4vw,36px)}h3{font-size:20px}
+a{color:var(--g)}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin-inline:auto}
+.scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:72px;scroll-behavior:smooth}
+button,input,select{font:inherit}
+.btn{min-height:44px;padding:8px 18px;border-radius:10px;border:1.5px solid var(--g);background:var(--g);color:#fff;cursor:pointer;font-weight:600}
+.btn.ghost{background:transparent;color:var(--g)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.lead{color:var(--mute);max-width:68ch}
+.note{font-size:13px;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);max-width:1340px;margin-inline:auto}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex:none}
+.logo b{font:700 22px "Readex Pro",sans-serif}
+.logo small{display:block;font-size:12px;color:var(--mute);line-height:1}
+nav.scroll{display:flex;gap:4px;margin-inline-start:auto}
+nav a{padding:10px 12px;border-radius:8px;text-decoration:none;color:var(--ink);font-weight:500;white-space:nowrap}
+nav a:hover{background:var(--sand)}
+</style>
+<header><div class="hd">
+  <a class="logo" href="#top" aria-label="نُموّ">
+    <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="#2e8b4e" stroke-width="5" stroke-dasharray="60 41" transform="rotate(130 20 20)"/><circle cx="20" cy="20" r="16" fill="none" stroke="#F6B80F" stroke-width="5" stroke-dasharray="14 87" stroke-dashoffset="-60" transform="rotate(130 20 20)"/><circle cx="20" cy="20" r="16" fill="none" stroke="#D40E3E" stroke-width="5" stroke-dasharray="12 89" stroke-dashoffset="-74" transform="rotate(130 20 20)"/><path d="M20 29V17" stroke="#001280" stroke-width="2.4" stroke-linecap="round"/><path d="M20 19c0-5 4-7 8-7 0 5-3 8-8 7zM20 22c0-4-3-6-7-6 0 4 3 7 7 6z" fill="#00A5B3"/></svg>
+    <span><b>نُموّ</b><small>مركز تدريب التغذية</small></span>
+  </a>
+  <nav class="scroll" aria-label="الأقسام">
+    <a href="#tracks">المسارات</a><a href="#modules">الوحدات</a><a href="#muac-video">فيديو MUAC</a><a href="#zscore">حاسبة Z-score</a><a href="#trainer">حقيبة المدرّب</a><a href="#cert">الشهادة</a>
+  </nav>
+</div></header>
+
+<style>
+.hero{background:var(--gd);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);line-height:1.1}
+.hero p{color:#cdd6f5;font-size:17px;max-width:58ch}
+.hero .fig{margin:0;width:100%;aspect-ratio:3/2;border-radius:22px;overflow:hidden;background:#0a1f8f;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.hero .fig img{width:100%;height:100%;object-fit:cover;display:block}
+.stats{display:flex;flex-wrap:wrap;gap:12px 28px;margin:22px 0}
+.stats div b{display:block;font:700 28px "Readex Pro",sans-serif;color:#fff}
+.stats div span{font-size:14px;color:#b9c4ef}
+.prog{background:rgba(255,255,255,.08);border-radius:14px;padding:14px 16px;max-width:460px}
+.bar{height:10px;border-radius:6px;background:rgba(255,255,255,.15);overflow:hidden;margin-top:8px}.bar i{display:block;height:100%;background:var(--acc);width:0;transition:width .6s}
+.hero .btn{background:var(--acc);border-color:var(--acc);color:#000}
+.hero .btn.ghost{background:transparent;color:#fff;border-color:#fff}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero .fig{order:-1}}
+</style>
+<section class="hero band" id="top"><div class="wrap">
+  <div>
+    <h1>نُموّ: تدريب عملي لطواقم التغذية</h1>
+    <p>أربع وحدات قصيرة تغطي القياس، وعلاج سوء التغذية الحاد، وتغذية الرضع، والإحالة والنماذج. كل وحدة فيها خلاصة واضحة وجدول مرجعي واختبار قصير، وكلها مبنية على إرشادات منظمة الصحة العالمية واليونيسف.</p>
+    <div class="stats"><div><b>4</b><span>وحدات تدريبية</span></div><div><b>3</b><span>مسارات للطواقم</span></div><div><b>16</b><span>سؤال تدريبي</span></div></div>
+    <div class="prog"><span id="progTxt">تقدّمك: لم تبدأ بعد</span><div class="bar"><i id="progBar"></i></div></div>
+    <p style="display:flex;gap:10px;flex-wrap:wrap;margin-top:20px"><a class="btn" href="#modules" style="text-decoration:none;display:inline-flex;align-items:center">ابدأ التدريب</a><a class="btn ghost" href="#zscore" style="text-decoration:none;display:inline-flex;align-items:center">حاسبة Z-score</a><a class="btn ghost" href="#trainer" style="text-decoration:none;display:inline-flex;align-items:center">أنا مدرّب</a></p>
+  </div>
+  <figure class="fig"><img src="img/hero.webp" width="1200" height="800" alt="عاملة صحية تقيس محيط منتصف الذراع لطفل يجلس في حضن أمه داخل خيمة صحية" fetchpriority="high"></figure>
+</div></section>
+
+<style>
+.tracks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin-top:20px}
+.trk{border:1px solid var(--line);border-radius:16px;padding:20px;background:var(--card);display:flex;flex-direction:column;gap:8px}
+.trk h3{margin:0}
+.trk .who{color:var(--mute);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
+.chip{font-size:13px;padding:3px 10px;border-radius:20px;background:var(--sand);color:var(--ink)}
+.chip.ext{background:transparent;border:1px solid var(--line)}
+</style>
+<section class="band" id="tracks" style="background:var(--sand)"><div class="wrap">
+  <h2>اختر مسارك حسب دورك في الطاقم</h2>
+  <p class="lead">كل مسار يحدد الوحدات الأساسية والمدة التقريبية للتدريب الحضوري.</p>
+  <div class="tracks" id="trackList"></div>
+</div></section>
+
+<style>
+.mods{display:grid;gap:18px;margin-top:22px}
+.mod{border:1px solid var(--line);border-radius:18px;background:var(--card);overflow:hidden}
+.mod>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center;padding:18px 20px}
+.mod>summary::-webkit-details-marker{display:none}
+.mk{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;color:#fff;font:700 18px "Readex Pro",sans-serif}
+.mod h3{margin:0}.mod .sub{color:var(--mute);font-size:14px}
+.st{font-size:13px;padding:4px 10px;border-radius:20px;background:var(--sand);white-space:nowrap}
+.st.ok{background:var(--grn);color:#fff}
+.cover{grid-column:1/-1;margin:0;border-radius:14px;overflow:hidden;aspect-ratio:3/1;background:var(--sand)}.cover img{width:100%;height:100%;object-fit:cover;display:block}
+.mbody{padding:0 20px 22px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px}
+.pts{margin:0;padding-inline-start:20px}.pts li{margin-bottom:8px}
+.key{border-inline-start:4px solid var(--g);background:var(--sand);padding:12px 14px;border-radius:8px;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{padding:8px;border-bottom:1px solid var(--line);text-align:start}th{font-weight:600}
+.sw{display:inline-block;width:12px;height:12px;border-radius:3px;margin-inline-end:6px;vertical-align:-1px}
+.quiz{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--bg)}
+.q{margin-bottom:14px}.q p{margin:0 0 6px;font-weight:600}
+.q label{display:flex;gap:8px;align-items:flex-start;padding:8px 10px;border-radius:8px;cursor:pointer;min-height:44px}
+.q label:hover{background:var(--sand)}
+.q input{margin-top:6px;accent-color:var(--g)}
+.q label.right{background:color-mix(in srgb,var(--grn) 18%,transparent)}.q label.wrong{background:color-mix(in srgb,var(--red) 16%,transparent)}
+.res{margin-top:8px;font-weight:600}
+.ext{font-size:14px;margin-top:14px}.ext a{display:block;margin-top:4px}
+@media(max-width:820px){.mbody{grid-template-columns:1fr}.mod>summary{grid-template-columns:auto minmax(0,1fr)}.mod>summary .st{grid-column:2}}
+</style>
+<section class="band" id="modules"><div class="wrap">
+  <h2>الوحدات التدريبية</h2>
+  <p class="lead">اقرأ الخلاصة ثم جاوب على الاختبار. النجاح 75% فأكثر، ونتيجتك تنحفظ على جهازك.</p>
+  <div class="mods" id="modList"></div>
+  <p class="note">المحتوى مبني على إرشادات منظمة الصحة العالمية واليونيسف. عند أي اختلاف، يُعتمد البروتوكول الوطني وإرشادات قطاع التغذية المحلي.</p>
+</div></section>
+
+<style>
+.vid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;margin-top:20px;align-items:start}
+.screen{background:#001280;border-radius:18px;overflow:hidden;position:relative}
+.screen svg{display:block;width:100%;height:auto;aspect-ratio:16/10}
+.cap{background:#000b55;color:#fff;padding:14px 18px;min-height:76px;font-size:17px}
+.cap b{color:#F6B80F;font-family:"Readex Pro";margin-inline-end:6px}
+.ctl{display:flex;align-items:center;gap:10px;padding:10px 14px;background:#000b55;border-top:1px solid #1a2a8a;flex-wrap:wrap}
+.ctl button{min-height:44px;min-width:44px;border-radius:10px;border:1px solid #2a3d9e;background:#0a1f8f;color:#fff;cursor:pointer;padding:6px 12px}
+.ctl button[aria-current=true]{background:var(--acc);border-color:var(--acc);color:#000}
+.tl{flex:1 1 120px;height:6px;background:#1a2a8a;border-radius:4px;overflow:hidden}.tl i{display:block;height:100%;width:0;background:var(--acc)}
+.sc{opacity:0;transition:opacity .5s}.sc.on{opacity:1}
+.sc.on .draw{animation:dr 1.6s ease forwards}@keyframes dr{from{stroke-dashoffset:300}to{stroke-dashoffset:0}}
+.sc.on .pop{animation:pp .6s .9s both}@keyframes pp{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+.sc.on .wrapband{animation:wb 1.8s .3s both}@keyframes wb{from{opacity:0;transform:translateX(160px)}to{opacity:1;transform:none}}
+.sc.on .slide{animation:sl 3.4s .4s both cubic-bezier(.4,0,.2,1)}@keyframes sl{from{transform:translateX(-260px)}to{transform:translateX(0)}}
+.sc.on .fadein{animation:fi .5s both}.sc.on .d1{animation-delay:.3s}.sc.on .d2{animation-delay:1.1s}.sc.on .d3{animation-delay:1.9s}@keyframes fi{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.pro{margin:18px 0 26px}.pro video{width:100%;height:auto;border-radius:18px;background:#001280;display:block}
+.tips{display:grid;gap:10px}
+.tip{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--card)}
+.tip b{display:block;font-family:"Readex Pro"}
+.tapes{margin-top:26px}
+@media(max-width:860px){.vid{grid-template-columns:1fr}}
+</style>
+<section class="band" id="muac-video" style="background:var(--sand)"><div class="wrap">
+  <h2>فيديو تعليمي: استخدام شريط MUAC خطوة بخطوة</h2>
+  <div class="pro"><video controls preload="none" playsinline poster="img/muac-poster.jpg" width="1280" height="720"><source src="muac720.mp4" type="video/mp4"></video>
+  <p class="note">الفيديو الكامل (دقيقة ونصف) مع موسيقى هادئة: القياس، الشدّ الصحيح، قراءة النافذة، تفسير الألوان، وفحص الوذمة. وتحته نسخة تفاعلية خفيفة بالخطوات.</p></div>
+  <p class="lead">رسم متحرك خفيف يشتغل داخل الصفحة بدون تحميل، فبيناسب الإنترنت الضعيف. اضغط تشغيل أو انتقل للخطوة اللي بدك ياها.</p>
+  <div class="vid">
+    <div class="screen">
+      <svg viewBox="0 0 640 400" role="img" aria-label="رسم متحرك لخطوات قياس محيط منتصف الذراع">
+        <defs>
+          <linearGradient id="skin" x1="0" x2="1"><stop offset="0" stop-color="#c98f6b"/><stop offset=".55" stop-color="#e2ad88"/><stop offset="1" stop-color="#b97d5a"/></linearGradient>
+          <linearGradient id="shirt" x1="0" x2="1"><stop offset="0" stop-color="#5d8fb8"/><stop offset="1" stop-color="#7fb0d6"/></linearGradient>
+          <g id="arm">
+            <path d="M250 40 C250 20 390 20 390 40 L392 110 L248 110Z" fill="url(#shirt)"/>
+            <path d="M262 100 C258 180 262 260 272 330 L338 330 C346 260 352 180 348 100Z" fill="url(#skin)"/>
+            <ellipse cx="305" cy="336" rx="36" ry="12" fill="#b97d5a"/>
+            <path d="M268 130 C275 200 275 260 282 320" stroke="#a96d4c" stroke-width="3" fill="none" opacity=".35"/>
+          </g>
+        </defs>
+        <rect width="640" height="400" fill="#001280"/>
+        <circle cx="320" cy="210" r="190" fill="#0a1f8f"/>
+
+        <g class="sc" data-s="0">
+          <use href="#arm"/>
+          <circle cx="300" cy="96" r="8" fill="#fff"/><circle cx="305" cy="326" r="8" fill="#fff"/>
+          <path class="draw" d="M300 96 L305 326" stroke="#F6B80F" stroke-width="4" stroke-dasharray="300" stroke-dashoffset="300" fill="none"/>
+          <g class="pop" style="transform-origin:302px 211px"><circle cx="302" cy="211" r="11" fill="#D40E3E" stroke="#fff" stroke-width="3"/></g>
+          <g font-family="IBM Plex Sans Arabic" font-size="18" fill="#fff">
+            <text x="415" y="100">رأس الكتف</text><line x1="410" y1="95" x2="312" y2="96" stroke="#fff" stroke-opacity=".5"/>
+            <text x="415" y="330">المرفق</text><line x1="410" y1="325" x2="317" y2="326" stroke="#fff" stroke-opacity=".5"/>
+            <text class="pop" x="70" y="216" fill="#F6B80F" font-weight="600">نقطة المنتصف</text><line class="pop" x1="185" y1="211" x2="288" y2="211" stroke="#F6B80F"/>
+          </g>
+        </g>
+
+        <g class="sc" data-s="1">
+          <use href="#arm"/>
+          <g class="wrapband">
+            <path d="M258 200 Q305 228 352 200 L352 222 Q305 250 258 222Z" fill="#2e8b4e"/>
+            <path d="M258 200 Q282 214 300 216 L300 238 Q282 236 258 222Z" fill="#D40E3E"/>
+            <path d="M300 216 Q310 216 318 215 L318 237 Q310 238 300 238Z" fill="#F6B80F"/>
+            <path d="M352 205 L470 190 L470 214 L352 226Z" fill="#2e8b4e"/>
+            <rect x="290" y="210" width="30" height="20" rx="3" fill="none" stroke="#fff" stroke-width="3"/>
+          </g>
+          <g font-family="IBM Plex Sans Arabic" font-size="18" fill="#fff">
+            <text x="60" y="90" class="fadein d1">الذراع اليسرى، مرتخية</text>
+            <text x="60" y="118" class="fadein d2">الشريط ملاصق للجلد</text>
+            <text x="60" y="146" class="fadein d3" fill="#F6B80F">بدون شدّ وبدون ارتخاء</text>
+          </g>
+        </g>
+
+        <g class="sc" data-s="2">
+          <clipPath id="tapeclip"><rect x="40" y="140" width="560" height="110" rx="14"/></clipPath><rect x="40" y="140" width="560" height="110" rx="14" fill="#000b55"/>
+          <g clip-path="url(#tapeclip)"><g class="slide">
+            <rect x="60" y="165" width="250" height="60" fill="#D40E3E"/>
+            <rect x="310" y="165" width="100" height="60" fill="#F6B80F"/>
+            <rect x="410" y="165" width="420" height="60" fill="#2e8b4e"/>
+            <g font-family="Readex Pro" font-size="17" fill="#fff" text-anchor="middle">
+              <text x="110" y="202">9</text><text x="210" y="202">10</text><text x="310" y="202" fill="#111">11.5</text><text x="410" y="202">12.5</text><text x="510" y="202">13</text>
+            </g>
+          </g></g>
+          <rect x="312" y="155" width="56" height="80" rx="6" fill="none" stroke="#fff" stroke-width="4"/>
+          <path d="M340 140 L330 126 L350 126Z" fill="#fff"/><path d="M340 250 L330 264 L350 264Z" fill="#fff"/>
+          <g font-family="IBM Plex Sans Arabic" fill="#fff" text-anchor="middle">
+            <text x="360" y="300" font-size="22" class="fadein d3">القراءة: <tspan fill="#F6B80F" font-weight="600">11.8 سم = 118 ملم</tspan></text>
+            <text x="360" y="330" font-size="17" class="fadein d3" opacity=".85">اقرأ اللون والرقم من داخل النافذة</text>
+          </g>
+        </g>
+
+        <g class="sc" data-s="3" font-family="IBM Plex Sans Arabic" text-anchor="middle">
+          <g class="fadein d1"><rect x="40" y="90" width="175" height="210" rx="16" fill="#D40E3E"/><text x="127" y="140" fill="#fff" font-size="22" font-weight="600">أحمر</text><text x="127" y="180" fill="#fff" font-size="20">أقل من 115</text><text x="127" y="220" fill="#fff" font-size="16">حاد شديد SAM</text><text x="127" y="260" fill="#fff" font-size="15">إحالة للعلاج OTP</text></g>
+          <g class="fadein d2"><rect x="232" y="90" width="175" height="210" rx="16" fill="#F6B80F"/><text x="320" y="140" fill="#1a1a1a" font-size="22" font-weight="600">أصفر</text><text x="320" y="180" fill="#1a1a1a" font-size="20">115 – 124</text><text x="320" y="220" fill="#1a1a1a" font-size="16">حاد متوسط MAM</text><text x="320" y="260" fill="#1a1a1a" font-size="15">إحالة للتكميلي TSFP</text></g>
+          <g class="fadein d3"><rect x="424" y="90" width="175" height="210" rx="16" fill="#2e8b4e"/><text x="512" y="140" fill="#fff" font-size="22" font-weight="600">أخضر</text><text x="512" y="180" fill="#fff" font-size="20">125 فأكثر</text><text x="512" y="220" fill="#fff" font-size="16">طبيعي</text><text x="512" y="260" fill="#fff" font-size="15">إرشاد ومتابعة دورية</text></g>
+          <text x="320" y="345" fill="#F6B80F" font-size="17" class="fadein d3">بالملم · وأي وذمة ثنائية = SAM مهما كان اللون</text>
+        </g>
+
+        <g class="sc" data-s="4" font-family="IBM Plex Sans Arabic" text-anchor="middle">
+          <rect x="120" y="70" width="400" height="260" rx="20" fill="#000b55"/>
+          <g fill="#fff" font-size="20">
+            <text x="320" y="120" class="fadein d1" font-weight="600" fill="#F6B80F">فحص الوذمة</text>
+            <text x="320" y="170" class="fadein d1">اضغط بالإبهامين على ظهر القدمين</text>
+            <text x="320" y="210" class="fadein d2">عُدّ: ألف ومية واحد، اتنين، تلاتة</text>
+            <text x="320" y="250" class="fadein d3">إذا ضلّت الحفرة بالقدمين = وذمة ثنائية</text>
+            <text x="320" y="292" class="fadein d3" fill="#ff7a96" font-weight="600">إحالة فورية</text>
+          </g>
+        </g>
+      </svg>
+      <div class="cap" aria-live="polite" id="vCap"></div>
+      <div class="ctl">
+        <button type="button" id="vPlay" aria-label="تشغيل">▶ تشغيل</button>
+        <div class="tl"><i id="vBar"></i></div>
+        <span id="vSteps" style="display:flex;gap:6px"></span>
+      </div>
+    </div>
+    <div class="tips">
+      <div class="tip"><b>العمر المناسب</b>الشريط للأطفال من 6 إلى 59 شهراً. الأصغر من 6 أشهر يُقيَّم بالوزن والطول والعلامات السريرية.</div>
+      <div class="tip"><b>وضعية الطفل</b>الطفل واقف أو قاعد بحضن أمه، والذراع مرتخية وممدودة بجانب الجسم.</div>
+      <div class="tip"><b>كرّر القياس</b>إذا القراءة على حدّ اللون أو بتشك فيها، شيل الشريط وقيس مرة ثانية.</div>
+      <div class="tip"><b>سجّل بالملم</b>الشريط بالسنتيمتر: 11.8 سم تنكتب 118 ملم. لا تخلط الوحدتين بنفس السجل.</div>
+      <div class="tip"><b>جرّب الحاسبة</b>بعد القياس، أدخل الوزن والطول في <a href="#zscore">حاسبة Z-score</a> لتطلع النتيجة كاملة.</div>
+    </div>
+  </div>
+
+  <div class="tapes">
+    <h3>أنواع الشريط اللي ممكن تلاقيها في الميدان</h3>
+    <div class="scroll"><table class="stack">
+      <thead><tr><th>الشريط</th><th>القفل والقراءة</th><th>العرض</th><th>سلّم بالملم</th><th>نقاط القطع</th><th>ملاحظة للفريق</th></tr></thead>
+      <tbody>
+        <tr><td><b>يونيسف القياسي (2009)</b></td><td>نافذة واحدة</td><td>ضيّق</td><td>نعم</td><td>115 و125 ملم</td><td>التعليمات بورقة منفصلة</td></tr>
+        <tr><td><b>يونيسف 2020</b></td><td>قفل بفتحتين مع نافذة</td><td>عريض</td><td>نعم</td><td>115 و125 ملم</td><td>التعليمات مطبوعة على ظهره، وأول توزيع له كان في منطقتنا</td></tr>
+        <tr><td><b>شريط MAMI</b></td><td>قفل بثلاث فتحات</td><td>عريض</td><td>لا</td><td>115 و125 ملم</td><td>بيعطي لون بس، فبتسجّل اللون مش رقم</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+</div></section>
+
+<style>
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px;margin-top:20px;align-items:start}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fld{display:flex;flex-direction:column;gap:4px}.fld.full{grid-column:1/-1}
+.fld label,.fld legend{font-weight:600;font-size:15px}
+.fld input,.fld select{width:100%}
+.seg{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg label{flex:1;text-align:center;min-height:44px;display:flex;align-items:center;justify-content:center;cursor:pointer;font-weight:500;gap:0}
+.seg label{position:relative}.fld .seg input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;pointer-events:none}
+.seg label:has(input:checked){background:var(--g);color:#fff}
+.seg label:has(input:focus-visible){outline:3px solid var(--acc);outline-offset:-3px}
+fieldset.fld{border:0;padding:0;margin:0}
+.out{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.verdict{padding:22px;color:#fff;background:#6b7c72}
+.verdict .big{font:700 clamp(26px,3.6vw,38px) "Readex Pro",sans-serif;line-height:1.15}
+.verdict.sam{background:var(--red)}.verdict.mam{background:var(--yel);color:#000}.verdict.ok{background:var(--grn)}
+.zs{padding:18px 22px;display:grid;gap:16px}
+.zrow{display:grid;grid-template-columns:8.5em minmax(0,1fr) 4.5em;gap:10px;align-items:center}
+.zrow b{font:700 20px "Readex Pro";text-align:end;direction:ltr}
+.scale{position:relative;height:18px;border-radius:9px;direction:ltr}
+.scale{background:linear-gradient(to right,#D40E3E 0 12.5%,#F6B80F 12.5% 25%,#2e8b4e 25% 75%,#9fc9ac 75%)}
+.scale i{position:absolute;top:-5px;width:6px;height:28px;border-radius:3px;background:var(--ink);transform:translateX(-50%);transition:left .4s}
+.ticks{position:relative;height:18px;direction:ltr;font-size:13px;color:var(--mute)}.ticks span{position:absolute;transform:translateX(-50%)}
+.warn{margin:0 22px 18px;padding:10px 14px;border-radius:10px;background:color-mix(in srgb,var(--acc) 15%,transparent);font-size:15px}
+.warn:empty{display:none}
+.acts{display:flex;gap:10px;flex-wrap:wrap;padding:0 22px 20px}
+.how{margin-top:26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px}
+.how div{border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--card)}
+.how b{display:block;color:var(--g);font-family:"Readex Pro"}
+@media(max-width:860px){.calc{grid-template-columns:1fr}}
+@media(max-width:480px){.form{grid-template-columns:1fr}.zrow{grid-template-columns:minmax(0,1fr) 4.5em}.zrow .scale{grid-column:1/-1;grid-row:2}}
+</style>
+<section class="band" id="zscore"><div class="wrap">
+  <h2>حاسبة Z-score</h2>
+  <p class="lead">تحسب الوزن للطول والوزن للعمر والطول للعمر حسب معايير نمو الطفل لمنظمة الصحة العالمية (2006)، وتدمجها مع قياس MUAC والوذمة لتعطي التصنيف. للأطفال من الولادة حتى 59 شهراً. ما بتحفظ أي اسم أو رقم هوية.</p>
+  <div class="calc">
+    <form class="form" id="zf" novalidate>
+      <fieldset class="fld full"><legend>الجنس</legend><div class="seg"><label><input type="radio" name="sex" value="b" checked>ذكر</label><label><input type="radio" name="sex" value="g">أنثى</label></div></fieldset>
+      <div class="fld"><label for="age">العمر بالأشهر</label><input id="age" type="number" inputmode="decimal" min="0" max="59.9" step="0.1" placeholder="مثال: 18"></div>
+      <div class="fld"><label for="wt">الوزن (كغ)</label><input id="wt" type="number" inputmode="decimal" min="0.9" max="58" step="0.1" placeholder="مثال: 8.4"></div>
+      <div class="fld"><label for="ht">الطول (سم)</label><input id="ht" type="number" inputmode="decimal" min="38" max="130" step="0.1" placeholder="مثال: 76.5"></div>
+      <div class="fld"><label for="muac">MUAC (ملم)</label><input id="muac" type="number" inputmode="numeric" min="70" max="250" step="1" placeholder="مثال: 118"></div>
+      <fieldset class="fld full"><legend>طريقة قياس الطول</legend><div class="seg"><label><input type="radio" name="pos" value="l" checked>مستلقٍ</label><label><input type="radio" name="pos" value="s">واقف</label></div></fieldset>
+      <fieldset class="fld full"><legend>وذمة ثنائية في القدمين</legend><div class="seg"><label><input type="radio" name="oed" value="0" checked>لا يوجد</label><label><input type="radio" name="oed" value="1">يوجد</label></div></fieldset>
+      <div class="fld full" style="flex-direction:row;gap:10px"><button class="btn" type="submit" style="flex:1">احسب</button><button class="btn ghost" type="reset">مسح</button></div>
+    </form>
+    <div class="out" aria-live="polite">
+      <div class="verdict" id="vd"><div class="big">أدخل القياسات</div><div id="vdSub">العمر والوزن والطول، وMUAC إذا متوفر.</div></div>
+      <div class="zs">
+        <div class="zrow"><span>الوزن للطول WHZ</span><div class="scale"><i id="kWHZ" style="left:50%;opacity:0"></i></div><b id="tWHZ">—</b></div>
+        <div class="zrow"><span>الوزن للعمر WAZ</span><div class="scale"><i id="kWAZ" style="left:50%;opacity:0"></i></div><b id="tWAZ">—</b></div>
+        <div class="zrow"><span>الطول للعمر HAZ</span><div class="scale"><i id="kHAZ" style="left:50%;opacity:0"></i></div><b id="tHAZ">—</b></div>
+        <div class="zrow"><span></span><div class="ticks"><span style="left:0.0%">-4</span><span style="left:12.5%">-3</span><span style="left:25.0%">-2</span><span style="left:50.0%">0</span><span style="left:75.0%">+2</span><span style="left:100.0%">+4</span></div><b></b></div>
+      </div>
+      <div class="warn" id="zw"></div>
+      <div class="acts"><button class="btn ghost" type="button" id="zCopy">انسخ النتيجة</button><span class="note" id="zMsg" aria-live="polite"></span></div>
+    </div>
+  </div>
+  <div class="how">
+    <div><b>١. اختر الجنس وأدخل العمر</b>العمر بالأشهر. إذا تاريخ الميلاد مش معروف، قدّره بتقويم الأحداث المحلية.</div>
+    <div><b>٢. أدخل الوزن والطول</b>حدّد إذا الطفل انقاس مستلقي أو واقف، والحاسبة بتصحّح الفرق (0.7 سم) لحالها.</div>
+    <div><b>٣. أضف MUAC والوذمة</b>بيندمجوا مع WHZ في التصنيف النهائي. أي وذمة ثنائية = SAM.</div>
+    <div><b>٤. اقرأ وانسخ</b>اللون يعطيك التصنيف والإجراء، وزر النسخ يجهّز ملخص للسجل أو ورقة الإحالة.</div>
+  </div>
+  <p class="note">أداة تدريبية مساعدة. القرار العلاجي يتبع البروتوكول الوطني وتقييم الكادر الصحي.</p>
+</div></section>
+
+<style>
+.tk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:20px}
+.panel{border:1px solid var(--line);border-radius:16px;padding:20px;background:var(--card)}
+.picks label{display:flex;gap:10px;align-items:center;min-height:44px}
+.picks input{width:20px;height:20px;accent-color:var(--g)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}
+select,input[type=text]{min-height:44px;font-size:16px;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.agenda td:first-child{white-space:nowrap;font-weight:600;color:var(--g)}
+@media(max-width:820px){.tk{grid-template-columns:1fr}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<section class="band" id="trainer"><div class="wrap">
+  <h2>حقيبة المدرّب</h2>
+  <p class="lead">خطط الجلسات الجاهزة لكل وحدة، ومنشئ برنامج تدريبي ليوم أو يومين. اختبارات الوحدات تنفع كاختبار قبلي وبعدي.</p>
+  <div class="scroll"><table class="stack" id="planTbl"><thead><tr><th>الوحدة</th><th>المدة</th><th>الأنشطة العملية</th><th>المواد المطلوبة</th></tr></thead><tbody></tbody></table></div>
+  <div class="tk">
+    <div class="panel picks">
+      <h3>ابنِ برنامج التدريب</h3>
+      <div id="pickList"></div>
+      <div class="row"><label for="startT">يبدأ الساعة</label><select id="startT"><option>08:30</option><option selected>09:00</option><option>10:00</option><option>14:00</option></select>
+      <label for="aud">الفئة</label><select id="aud"></select></div>
+      <button class="btn" id="build">اعرض البرنامج</button>
+    </div>
+    <div class="panel">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><h3 style="margin:0">البرنامج</h3><button class="btn ghost" id="copyAg">انسخ البرنامج</button></div>
+      <table class="agenda" id="agTbl" style="margin-top:12px"><tbody><tr><td colspan="2" class="note">اختر الوحدات واضغط «اعرض البرنامج».</td></tr></tbody></table>
+      <p class="note" id="copyMsg" aria-live="polite"></p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.certwrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:28px;align-items:start}
+.cert{aspect-ratio:1.414/1;border:10px solid var(--gd);outline:2px solid var(--acc);outline-offset:-18px;background:light-dark(#fffdf8,#14221a);border-radius:6px;padding:clamp(18px,4vw,44px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px}
+.cert .t{font:700 clamp(20px,3vw,30px) "Readex Pro",sans-serif;color:var(--g)}
+.cert .n{font:700 clamp(22px,3.6vw,38px) "Readex Pro",sans-serif;border-bottom:2px solid var(--line);padding:4px 24px;min-width:60%}
+.cert .s{font-size:clamp(13px,1.6vw,16px);color:var(--mute)}
+.cert.locked{filter:grayscale(1);opacity:.55}
+.need li{margin-bottom:4px}
+@media(max-width:820px){.certwrap{grid-template-columns:1fr}}
+</style>
+<section class="band" id="cert" style="background:var(--sand)"><div class="wrap certwrap">
+  <div>
+    <h2>شهادة إتمام</h2>
+    <p class="lead">بتنفتح الشهادة بعد ما تنجح في الوحدات الأربع. اكتب اسمك كما تريده أن يظهر.</p>
+    <div class="row"><input type="text" id="nm" placeholder="الاسم الكامل" aria-label="الاسم الكامل" style="flex:1"></div>
+    <ul class="need" id="need"></ul>
+    <p class="note">لحفظ الشهادة: خذ لقطة شاشة لها.</p>
+  </div>
+  <div class="cert locked" id="certCard">
+    <svg width="54" height="54" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="#2e8b4e" stroke-width="5"/><path d="M20 29V17" stroke="#001280" stroke-width="2.4" stroke-linecap="round"/><path d="M20 19c0-5 4-7 8-7 0 5-3 8-8 7zM20 22c0-4-3-6-7-6 0 4 3 7 7 6z" fill="#00A5B3"/></svg>
+    <div class="t">شهادة إتمام تدريب</div>
+    <div class="s">تشهد منصة نُموّ بأنّ</div>
+    <div class="n" id="certName">—</div>
+    <div class="s">أتمّ بنجاح الوحدات الأربع: القياسات، وإدارة سوء التغذية الحاد، وتغذية الرضع وصغار الأطفال، والإحالة وتعبئة النماذج</div>
+    <div class="s" id="certDate"></div>
+  </div>
+</div></section>
+
+<style>
+footer{padding:28px max(5vw,16px);border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+</style>
+<footer><div class="wrap">
+  <span>نُموّ — مبادرة تدريبية تطوعية لفرق التغذية. ليست صادرة عن أي جهة رسمية.</span>
+  <span>developed by Mohammed Hammad</span>
+</div></footer>
+
+<script src="who.js"></script>
+<script>
+{
+const MODS=[
+{id:'m1',c:'#00A5B3',img:'img/m1.webp',alt:'محطات القياس: الوزن بميزان معلّق، الطول على لوح القياس، وشريط MUAC',pos:'center 40%',k:'١',t:'القياسات: MUAC والوزن والطول',s:'التعرف المبكر على سوء التغذية عند الأطفال 6–59 شهراً',
+pts:['قِس محيط منتصف الذراع على الذراع اليسرى، في منتصف المسافة بين رأس الكتف والمرفق، والذراع مرتخية بجانب الجسم.','لفّ الشريط بإحكام بدون ضغط على الجلد، واقرأ القيمة بالمليمتر، وأعد القياس إذا كان عندك شك.','افحص الوذمة (الانتفاخ) في القدمين: اضغط بالإبهامين على ظهر القدمين ثلاث ثوانٍ. إذا بقيت الحفرة في القدمين معاً فهي وذمة ثنائية، وتُصنّف سوء تغذية حاد شديد مهما كان قياس MUAC.','الطفل الأصغر من سنتين أو أقصر من 87 سم يُقاس طوله وهو مستلقٍ، والأكبر يُقاس واقفاً. يُوزن الطفل بملابس خفيفة لأقرب 0.1 كغ.','مؤشر الوزن للطول (WHZ): أقل من ‎-3 حاد شديد، ومن ‎-3 إلى أقل من ‎-2 حاد متوسط.','للحوامل والمرضعات تُعتمد نقطة القطع حسب بروتوكول القطاع المحلي (غالباً أقل من 230 ملم).','احسب WHZ وWAZ وHAZ مباشرة من <a href="#zscore">حاسبة Z-score</a> في هذه المنصة، وشاهد <a href="#muac-video">فيديو الشريط</a> قبل التطبيق العملي.','ارسم الوزن والطول على منحنى النمو في كل زيارة: الخط المسطّح أو النازل علامة إنذار حتى لو كانت القراءة الحالية طبيعية.'],
+tbl:[['#D40E3E','أحمر','أقل من 115 ملم','سوء تغذية حاد شديد (SAM)'],['#F6B80F','أصفر','115 إلى أقل من 125 ملم','سوء تغذية حاد متوسط (MAM)'],['#2e8b4e','أخضر','125 ملم فأكثر','طبيعي']],
+q:[['طفل عمره 18 شهراً، قياس MUAC عنده 119 ملم ولا يوجد وذمة. ما التصنيف؟',['طبيعي','سوء تغذية حاد متوسط','سوء تغذية حاد شديد'],1],
+['طفل قياسه 131 ملم، لكن عنده وذمة ثنائية في القدمين. ما التصنيف؟',['طبيعي لأن القياس فوق 125','سوء تغذية حاد شديد','نعيد القياس بعد أسبوع'],1],
+['على أي ذراع يُقاس MUAC؟',['اليسرى','اليمنى','أيهما أسهل'],0],
+['طفل عمره سنة ونصف، كيف يُقاس طوله؟',['واقفاً','مستلقياً','لا يُقاس'],1]]},
+{id:'m2',c:'#D40E3E',img:'img/m2.webp',alt:'عاملة صحية تسلّم أكياس الغذاء العلاجي لأم وطفلها في ركن العلاج الخارجي',pos:'center 45%',k:'٢',t:'إدارة سوء التغذية الحاد (CMAM)',s:'من الاكتشاف في المجتمع إلى العلاج والخروج',
+pts:['مكوّنات البرنامج: التوعية والكشف في المجتمع، والعلاج الخارجي للحالات الشديدة بدون مضاعفات (OTP)، والعلاج الداخلي في مركز الاستقرار للحالات مع مضاعفات، وبرنامج التغذية التكميلية للحالات المتوسطة (TSFP).','اختبار الشهية بالغذاء العلاجي الجاهز (RUTF) يحدد المسار: إذا نجح الطفل يُعالج خارجياً، وإذا فشل يُحال للعلاج الداخلي.','علامات الخطر التي تستدعي الإحالة الفورية: لا يستطيع الشرب أو الرضاعة، يتقيأ كل شيء، تشنجات، خمول أو فقدان وعي، وذمة شديدة (+++)، فشل اختبار الشهية.','جرعة الغذاء العلاجي تُحدد حسب وزن الطفل من جدول البروتوكول، وتُراجع في كل زيارة متابعة.','معيار الشفاء: قياس MUAC ‏125 ملم فأكثر و/أو WHZ ‏‎-2 فأكثر، مع غياب الوذمة، لزيارتين متتاليتين على الأقل.','مؤشرات الأداء حسب معايير اسفير: الشفاء أكثر من 75%، والوفاة أقل من 10%، والانقطاع أقل من 15%.','العلاج وحده لا يكفي: سوء التغذية مرتبط بالمياه النظيفة والنظافة والأمراض والأمن الغذائي، لذلك اربط العائلة بخدمات المياه والصحة والمساعدات الغذائية المتاحة.'],
+q:[['طفل SAM بدون مضاعفات ونجح في اختبار الشهية. أين يُعالج؟',['العلاج الخارجي OTP','مركز الاستقرار','برنامج التغذية التكميلية'],0],
+['أيّ مما يلي علامة خطر تستدعي إحالة فورية؟',['الطفل يرضع جيداً','تشنجات','قياس MUAC ‏121 ملم'],1],
+['ما الحد الأدنى لنسبة الشفاء حسب اسفير؟',['أكثر من 50%','أكثر من 75%','أكثر من 95%'],1],
+['الحالات المتوسطة (MAM) تُحال عادة إلى:',['برنامج التغذية التكميلية TSFP','مركز الاستقرار','لا تحتاج متابعة'],0]]},
+{id:'m3',c:'#005EB8',img:'img/m3.webp',alt:'عاملة صحية تشرح وضعية الرضاعة بدمية لأم ترضع طفلها، وعلى الطاولة أطعمة تكميلية',pos:'center 40%',k:'٣',t:'تغذية الرضع وصغار الأطفال (IYCF)',s:'الرضاعة الطبيعية والتغذية التكميلية، وفي حالات الطوارئ',
+pts:['البدء بالرضاعة الطبيعية خلال الساعة الأولى بعد الولادة.','رضاعة طبيعية مطلقة أول 6 أشهر: لا ماء ولا أعشاب ولا أي سوائل أخرى.','إدخال الأطعمة التكميلية من عمر 6 أشهر مع الاستمرار بالرضاعة حتى عمر سنتين أو أكثر.','التنوع الغذائي الأدنى: 5 مجموعات غذائية على الأقل من 8 يومياً. ووتيرة الوجبات: 2–3 وجبات من 6–8 أشهر، و3–4 وجبات مع 1–2 وجبة خفيفة من 9–23 شهراً.','علامات الالتقام الجيد: فم مفتوح على وسعه، الشفة السفلى مقلوبة للخارج، الذقن ملامس للثدي، ويظهر جزء من الهالة فوق الفم أكثر من تحته.','في الطوارئ: لا يُقبل التبرع ببدائل حليب الأم ولا توزيعها بشكل عام، وأي تغذية صناعية تكون موجهة وبإشراف ودعم، احتراماً للمدونة الدولية لتسويق بدائل حليب الأم.'],
+q:[['متى يبدأ إدخال الأطعمة التكميلية؟',['من عمر 4 أشهر','من عمر 6 أشهر','من عمر سنة'],1],
+['أم تسأل: هل أعطي طفلي (3 أشهر) ماء بالصيف؟',['نعم، كميات قليلة','لا، حليب الأم يكفي خلال الرضاعة المطلقة','فقط ماء مغلي'],1],
+['أي من هذه علامة التقام جيد؟',['الشفة السفلى مقلوبة للخارج','الخدود مسحوبة للداخل','صوت طقطقة أثناء الرضاعة'],0],
+['جهة تريد توزيع حليب صناعي على كل الأمهات في المخيم. التصرف الصحيح:',['نوافق لأنه طارئ','نرفض التوزيع العام ونبلّغ القطاع، والتغذية الصناعية تكون موجهة وبإشراف','نوزعه على من تطلب فقط'],1]]},
+{id:'m4',c:'#001280',img:'img/m4.webp',alt:'عامل صحي يعبّئ ورقة الإحالة وزميلته تشرح للأب مكان العيادة',pos:'center 35%',k:'٤',t:'الإحالة وتعبئة النماذج',s:'من الكشف إلى الإحالة إلى المتابعة، ببيانات دقيقة',
+pts:['خطوات الإحالة: التعرف على الحالة، شرح السبب للأهل بلغة بسيطة، تعبئة ورقة الإحالة، توجيه الأهل لمكان الخدمة، ثم متابعة وصول الحالة (الإحالة الراجعة).','ورقة الإحالة تحتوي على: الاسم، العمر بالأشهر، الجنس، قياس MUAC، وجود الوذمة، الوزن والطول إن توفرت، سبب الإحالة، جهة الإحالة، التاريخ، واسم القائم بالكشف.','سجّل العمر بالأشهر. إذا كان تاريخ الميلاد غير معروف، استعمل تقويم الأحداث المحلية لتقديره.','وحّد وحدة القياس في السجل (ملم مثلاً) ولا تخلط بين سم وملم.','أخطاء شائعة: شد الشريط أكثر من اللازم، القياس على الذراع الخطأ، نسيان فحص الوذمة، تكرار تسجيل نفس الطفل، وترك خانات فارغة.','حافظ على خصوصية بيانات العائلات: لا تصوّر النماذج ولا ترسلها عبر مجموعات عامة.','إشراك المجتمع يرفع نسبة الوصول ويقلل الانقطاع: اشرح للأهل وللوجهاء معنى ألوان الشريط، واسمع أسباب عدم المتابعة (المسافة، الوقت، الخوف) وابحث معهم عن حلول.'],
+q:[['كيف يُسجّل عمر الطفل في النموذج؟',['بالسنوات','بالأشهر','تقديرياً: صغير أو كبير'],1],
+['الأم لا تعرف تاريخ ميلاد طفلها. ماذا تفعل؟',['أترك الخانة فارغة','أستعمل تقويم الأحداث المحلية للتقدير','أكتب عمر أخيه'],1],
+['ما معنى الإحالة الراجعة؟',['إعادة الطفل للبيت','متابعة وصول الحالة وتلقي رد من الجهة المستقبِلة','إحالة الطفل مرتين'],1],
+['زميل يريد إرسال صور النماذج على مجموعة واتساب عامة. التصرف الصحيح:',['لا بأس للسرعة','نرفض حفاظاً على خصوصية البيانات ونستعمل القناة المعتمدة','نرسلها بدون الأسماء فقط'],1]]}
+];
+const TR=[
+{id:'f',t:'الفرق الميدانية والمثقفون الصحيون',w:'تكشف وتقيس وتحيل يومياً في المخيمات والعيادات.',m:['m1','m4','m2'],x:[]},
+{id:'s',t:'أخصائيو وممرضو التغذية',w:'يقدّمون العلاج والمتابعة ويشرفون على جودة البيانات.',m:['m1','m2','m3','m4'],x:[]},
+{id:'v',t:'المتطوعون الجدد',w:'بداية سريعة لفهم سوء التغذية وكيف نكتشفه.',m:['m1','m4'],x:[]}
+];
+const PLAN={m1:[120,'تدريب عملي على شريط MUAC بالأزواج، فحص الوذمة على صور، تمرين قراءة 10 قياسات','أشرطة MUAC، ميزان، لوح قياس الطول، صور حالات'],
+m2:[150,'دراسات حالة لتحديد المسار، محاكاة اختبار الشهية، مراجعة بطاقة المتابعة','عبوات RUTF للعرض، بطاقات حالات، بروتوكول القطاع'],
+m3:[120,'لعب أدوار للإرشاد، تطبيق وضعيات الرضاعة بدمية، تخطيط وجبة لطفل 9 أشهر','دمية، كتيب وضعيات الرضاعة، صور مجموعات الأغذية'],
+m4:[90,'تعبئة نماذج من حالات وهمية، تمرين اكتشاف الأخطاء، تقويم الأحداث المحلية','نماذج إحالة فارغة، سجل الكشف، تقويم الأحداث']};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let S={};try{S=JSON.parse(localStorage.getItem('numuw')||'{}')||{}}catch(e){S={}}
+const save=()=>{try{localStorage.setItem('numuw',JSON.stringify(S))}catch(e){}};
+const name=id=>MODS.find(m=>m.id===id);
+
+document.getElementById('trackList').innerHTML=TR.map(t=>`<div class="trk"><h3>${t.t}</h3><div class="who">${t.w}</div><div class="chips">${t.m.map(m=>`<span class="chip">${name(m).k}. ${name(m).t.split(':')[0].split('(')[0].trim()}</span>`).join('')}<span class="chip ext">حوالي ${Math.round(t.m.reduce((a,m)=>a+PLAN[m][0],0)/60*2)/2} ساعات</span>${t.x.map(x=>`<span class="chip ext">${x}</span>`).join('')}</div></div>`).join('');
+
+function drawMods(){
+ document.getElementById('modList').innerHTML=MODS.map(m=>{
+  const sc=S[m.id];const ok=sc!=null&&sc>=75;
+  return `<details class="mod" id="${m.id}"><summary><span class="mk" style="background:${m.c}">${m.k}</span><span><h3>${m.t}</h3><span class="sub">${m.s}</span></span><span class="st ${ok?'ok':''}">${sc==null?'لم يبدأ':ok?'ناجح '+sc+'%':'أعد المحاولة '+sc+'%'}</span></summary>
+  <div class="mbody">${m.img?`<figure class="cover"><img src="${m.img}" alt="${m.alt}" loading="lazy" style="object-position:${m.pos||'center'}"></figure>`:''}<div><ol class="pts">${m.pts.map(p=>`<li>${p}</li>`).join('')}</ol>
+  ${m.tbl?`<div class="key"><b>نقاط القطع لـ MUAC (أطفال 6–59 شهراً)</b><table><tbody>${m.tbl.map(r=>`<tr><td><span class="sw" style="background:${r[0]}"></span>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join('')}</tbody></table></div>`:''}
+</div>
+  <form class="quiz" data-m="${m.id}"><h3>اختبار الوحدة</h3>${m.q.map((q,i)=>`<fieldset class="q" style="border:0;padding:0;margin:0 0 14px"><p>${i+1}. ${q[0]}</p>${q[1].map((o,j)=>`<label><input type="radio" name="${m.id}q${i}" value="${j}" required>${o}</label>`).join('')}</fieldset>`).join('')}
+  <button class="btn" type="submit">صحّح إجاباتي</button><div class="res" aria-live="polite"></div></form></div></details>`}).join('');
+}
+drawMods();
+document.getElementById('modList').addEventListener('submit',e=>{
+ e.preventDefault();const f=e.target,m=name(f.dataset.m);let r=0;
+ m.q.forEach((q,i)=>{const sel=f.querySelector(`input[name="${m.id}q${i}"]:checked`);f.querySelectorAll(`input[name="${m.id}q${i}"]`).forEach(inp=>{const l=inp.parentElement;l.classList.remove('right','wrong');if(+inp.value===q[2])l.classList.add('right');else if(inp===sel)l.classList.add('wrong')});if(sel&&+sel.value===q[2])r++});
+ const sc=Math.round(r/m.q.length*100);S[m.id]=Math.max(sc,S[m.id]||0);save();
+ f.querySelector('.res').textContent=sc>=75?`أحسنت! ${r} من ${m.q.length} (${sc}%)`:`${r} من ${m.q.length} (${sc}%). راجع الإجابات المظللة بالأخضر وحاول مرة ثانية.`;
+ const st=f.closest('.mod').querySelector('.st');const best=S[m.id];st.className='st '+(best>=75?'ok':'');st.textContent=best>=75?'ناجح '+best+'%':'أعد المحاولة '+best+'%';
+ upd();
+});
+
+document.querySelector('#planTbl tbody').innerHTML=MODS.map(m=>`<tr><td><b>${m.k}. ${m.t}</b></td><td>${PLAN[m.id][0]} دقيقة</td><td>${PLAN[m.id][1]}</td><td>${PLAN[m.id][2]}</td></tr>`).join('');
+document.getElementById('pickList').innerHTML=MODS.map(m=>`<label><input type="checkbox" value="${m.id}" checked>${m.k}. ${m.t}</label>`).join('');
+document.getElementById('aud').innerHTML=TR.map(t=>`<option value="${t.id}">${t.t}</option>`).join('');
+document.getElementById('aud').addEventListener('change',e=>{const t=TR.find(x=>x.id===e.target.value);document.querySelectorAll('#pickList input').forEach(i=>i.checked=t.m.includes(i.value))});
+let agText='';
+const fmt=min=>{const h=Math.floor(min/60),m=min%60;return String(h).padStart(2,'0')+':'+String(m).padStart(2,'0')};
+document.getElementById('build').addEventListener('click',()=>{
+ const ids=[...document.querySelectorAll('#pickList input:checked')].map(i=>i.value);
+ const [h,mm]=document.getElementById('startT').value.split(':').map(Number);let t=h*60+mm;const rows=[];
+ const add=(d,txt)=>{rows.push([fmt(t),txt]);t+=d};
+ add(20,'افتتاح وتعارف واختبار قبلي');
+ ids.forEach((id,i)=>{add(PLAN[id][0],name(id).t+' — '+PLAN[id][1]);if(i<ids.length-1)add(i%2===0?15:45,i%2===0?'استراحة':'استراحة غداء')});
+ add(30,'اختبار بعدي وتقييم التدريب');rows.push([fmt(t),'ختام']);
+ const aud=TR.find(x=>x.id===document.getElementById('aud').value).t;
+ document.querySelector('#agTbl tbody').innerHTML=ids.length?rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join(''):'<tr><td colspan="2" class="note">اختر وحدة واحدة على الأقل.</td></tr>';
+ agText='برنامج تدريب نُموّ — '+aud+'\n'+rows.map(r=>r[0]+'  '+r[1]).join('\n');
+ document.getElementById('copyMsg').textContent='';
+});
+document.getElementById('copyAg').addEventListener('click',async()=>{const msg=document.getElementById('copyMsg');if(!agText){msg.textContent='اعرض البرنامج أولاً.';return}try{await navigator.clipboard.writeText(agText);msg.textContent='تم نسخ البرنامج.'}catch(e){msg.textContent='تعذّر النسخ، حدّد النص يدوياً.'}});
+
+const nm=document.getElementById('nm');try{nm.value=localStorage.getItem('numuw-name')||''}catch(e){}
+function upd(){
+ const done=MODS.filter(m=>(S[m.id]||0)>=75);const p=Math.round(done.length/MODS.length*100);
+ document.getElementById('progBar').style.width=p+'%';
+ document.getElementById('progTxt').textContent=done.length?`تقدّمك: ${done.length} من ${MODS.length} وحدات (${p}%)`:'تقدّمك: لم تبدأ بعد';
+ const left=MODS.filter(m=>(S[m.id]||0)<75);
+ document.getElementById('need').innerHTML=left.length?left.map(m=>`<li>باقي: <a href="#${m.id}">${m.t}</a></li>`).join(''):'<li>أتممت كل الوحدات.</li>';
+ const card=document.getElementById('certCard');card.classList.toggle('locked',left.length>0);
+ document.getElementById('certName').textContent=nm.value.trim()||'—';
+ const d=new Date();document.getElementById('certDate').textContent=left.length?'':'التاريخ: '+d.getDate()+'/'+(d.getMonth()+1)+'/'+d.getFullYear();
+}
+nm.addEventListener('input',()=>{try{localStorage.setItem('numuw-name',nm.value)}catch(e){}upd()});
+document.getElementById('need').addEventListener('click',e=>{const a=e.target.closest('a');if(a){const d=document.querySelector(a.getAttribute('href'));if(d)d.open=true}});
+upd();
+
+// ---- MUAC video ----
+const VS=[['الخطوة ١','حدّد نقطة المنتصف بين رأس الكتف والمرفق على الذراع اليسرى، والذراع مثنية 90 درجة. ضع علامة صغيرة بالقلم.'],
+['الخطوة ٢','أنزل الذراع مرتخية، ولفّ الشريط حول نقطة المنتصف. يكون ملاصق للجلد بدون ما يضغط اللحم وبدون فراغ.'],
+['الخطوة ٣','اقرأ القيمة من داخل النافذة لأقرب ملم، وسجّلها بالملم. هون القراءة 11.8 سم يعني 118 ملم.'],
+['الخطوة ٤','فسّر النتيجة: أحمر أقل من 115 ملم، أصفر من 115 إلى 124، أخضر 125 فأكثر.'],
+['الخطوة ٥','افحص الوذمة دايماً مع MUAC. الوذمة الثنائية تعني سوء تغذية حاد شديد وإحالة فورية مهما كان اللون.']];
+const scs=[...document.querySelectorAll('.sc')],vCap=document.getElementById('vCap'),vBar=document.getElementById('vBar'),vPlay=document.getElementById('vPlay'),vSteps=document.getElementById('vSteps');
+vSteps.innerHTML=VS.map((v,i)=>`<button type="button" data-i="${i}" aria-label="${v[0]}">${i+1}</button>`).join('');
+const DUR=6500;let vi=0,playing=false,vTimer=null,t0=0,raf=0;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function show(i){vi=i;scs.forEach((s,k)=>{s.classList.remove('on');if(k===i){void s.getBBox();requestAnimationFrame(()=>s.classList.add('on'))}});
+ vCap.innerHTML=`<b>${VS[i][0]}</b>${VS[i][1]}`;vSteps.querySelectorAll('button').forEach((b,k)=>b.setAttribute('aria-current',k===i));t0=performance.now();vBar.style.width=((i)/VS.length*100)+'%'}
+function tick(now){if(!playing)return;const p=Math.min(1,(now-t0)/DUR);vBar.style.width=((vi+p)/VS.length*100)+'%';
+ if(p>=1){if(vi<VS.length-1)show(vi+1);else{stop();vBar.style.width='100%';return}}raf=requestAnimationFrame(tick)}
+function play(){if(vi>=VS.length-1&&!playing)show(0);playing=true;vPlay.textContent='❚❚ إيقاف';vPlay.setAttribute('aria-label','إيقاف');t0=performance.now()-(0);raf=requestAnimationFrame(tick)}
+function stop(){playing=false;cancelAnimationFrame(raf);vPlay.textContent='▶ تشغيل';vPlay.setAttribute('aria-label','تشغيل')}
+vPlay.addEventListener('click',()=>playing?stop():play());
+vSteps.addEventListener('click',e=>{const b=e.target.closest('button');if(b){show(+b.dataset.i);if(playing){t0=performance.now()}}});
+show(0);
+
+// ---- Z-score calculator (WHO 2006 LMS) ----
+function lmsZ(x,r,adj){const[L,M,S]=r;let z=(Math.pow(x/M,L)-1)/(L*S);if(adj&&Math.abs(z)>3){const sd=k=>M*Math.pow(1+L*S*k,1/L);
+ if(z>3)z=3+(x-sd(3))/(sd(3)-sd(2));else z=-3+(x-sd(-3))/(sd(-2)-sd(-3))}return z}
+function interp(tab,v,step){const[s0,rows]=tab;const f=(v-s0)/step;if(f<0||f>rows.length-1)return null;const i=Math.floor(f),t=f-i,a=rows[i],b=rows[Math.min(i+1,rows.length-1)];return a.map((x,k)=>x+(b[k]-x)*t)}
+function hfaRow(sex,age){const rows=WHO['hfa'+sex][1];const idx=m=>m<24?m:m+1;const lo=Math.floor(age),hi=Math.min(60,lo+1),t=age-lo;
+ const a=rows[idx(lo)],b=rows[idx(hi)];return a.map((x,k)=>x+(b[k]-x)*t)}
+const $=id=>document.getElementById(id);let zText='';
+function setK(id,z){const k=$('k'+id),tx=$('t'+id);if(z==null||!isFinite(z)){k.style.opacity=0;tx.textContent='—';return}
+ k.style.opacity=1;k.style.left=Math.max(0,Math.min(100,(z+4)/8*100))+'%';tx.textContent=(z>0?'+':'')+z.toFixed(2)}
+$('zf').addEventListener('submit',e=>{e.preventDefault();
+ const sex=document.querySelector('input[name=sex]:checked').value,pos=document.querySelector('input[name=pos]:checked').value,oed=document.querySelector('input[name=oed]:checked').value==='1';
+ const age=parseFloat($('age').value),wt=parseFloat($('wt').value),ht0=parseFloat($('ht').value),mu=parseFloat($('muac').value);
+ const W=[];
+ if(!(age>=0&&age<60)){$('vd').className='verdict';$('vd').innerHTML='<div class="big">العمر مطلوب</div><div>أدخل عمر بين 0 و59 شهراً.</div>';['WHZ','WAZ','HAZ'].forEach(k=>setK(k,null));$('zw').textContent='';zText='';return}
+ let ht=ht0;if(ht0){if(age<24&&pos==='s'){ht+=0.7;W.push('أُضيف 0.7 سم لأن الطفل أصغر من سنتين وانقاس واقف.')}if(age>=24&&pos==='l'){ht-=0.7;W.push('طُرح 0.7 سم لأن الطفل عمره سنتين فأكثر وانقاس مستلقي.')}}
+ let whz=null,waz=null,haz=null;
+ if(wt&&ht){const tab=WHO[(age<24?'wfl':'wfh')+sex];const r=interp(tab,ht,0.5);if(r)whz=lmsZ(wt,r,true);else W.push('الطول خارج مدى جدول الوزن للطول ('+(age<24?'45–110':'65–120')+' سم).')}
+ if(wt){const r=interp(WHO['wfa'+sex],age,1);if(r)waz=lmsZ(wt,r,true)}
+ if(ht){haz=lmsZ(ht,hfaRow(sex,age),false)}
+ if(oed){W.push('مع وجود وذمة، الوزن غير موثوق: لا تعتمد على WHZ وWAZ.');}
+ if(whz!=null&&(whz<-5||whz>5))W.push('قيمة WHZ غير منطقية (خارج ±5): أعد القياس.');
+ if(haz!=null&&(haz<-6||haz>6))W.push('قيمة HAZ غير منطقية (خارج ±6): تأكد من العمر والطول.');
+ if(waz!=null&&(waz<-6||waz>5))W.push('قيمة WAZ غير منطقية: تأكد من الوزن والعمر.');
+ if(mu&&age<6)W.push('قياس MUAC غير معتمد لأقل من 6 أشهر.');
+ const muOk=mu&&age>=6;const wz=oed?null:whz;
+ let cls='ok',big='طبيعي',sub='لا يوجد سوء تغذية حاد. إرشاد تغذوي ومتابعة دورية.';
+ if(oed||(muOk&&mu<115)||(wz!=null&&wz<-3)){cls='sam';big='سوء تغذية حاد شديد (SAM)';sub='إحالة للعلاج: افحص المضاعفات واختبار الشهية لتحديد OTP أو مركز الاستقرار.'}
+ else if((muOk&&mu<125)||(wz!=null&&wz<-2)){cls='mam';big='سوء تغذية حاد متوسط (MAM)';sub='إحالة لبرنامج التغذية التكميلية TSFP ومتابعة.'}
+ else if(wz==null&&!muOk){cls='';big='البيانات غير كافية';sub='أدخل الوزن والطول، أو MUAC لعمر 6 أشهر فأكثر.'}
+ if(haz!=null&&haz<-2&&cls!=='')sub+=haz<-3?' ويوجد تقزّم شديد (HAZ أقل من -3).':' ويوجد تقزّم (HAZ أقل من -2).';
+ $('vd').className='verdict '+cls;$('vd').innerHTML=`<div class="big"></div><div></div>`;$('vd').children[0].textContent=big;$('vd').children[1].textContent=sub;
+ setK('WHZ',whz);setK('WAZ',waz);setK('HAZ',haz);$('zw').textContent=W.join(' ');
+ const f=z=>z==null?'—':z.toFixed(2);
+ zText=`الجنس: ${sex==='b'?'ذكر':'أنثى'} | العمر: ${age} شهر | الوزن: ${wt||'—'} كغ | الطول: ${ht0||'—'} سم (${pos==='l'?'مستلقٍ':'واقف'}) | MUAC: ${mu||'—'} ملم | وذمة: ${oed?'يوجد':'لا'}\nWHZ: ${f(whz)} | WAZ: ${f(waz)} | HAZ: ${f(haz)}\nالتصنيف: ${big}`;
+ $('zMsg').textContent='';
+});
+$('zf').addEventListener('reset',()=>{setTimeout(()=>{$('vd').className='verdict';$('vd').innerHTML='<div class="big">أدخل القياسات</div><div>العمر والوزن والطول، وMUAC إذا متوفر.</div>';['WHZ','WAZ','HAZ'].forEach(k=>setK(k,null));$('zw').textContent='';zText='';$('zMsg').textContent=''})});
+$('zCopy').addEventListener('click',async()=>{if(!zText){$('zMsg').textContent='احسب أولاً.';return}try{await navigator.clipboard.writeText(zText);$('zMsg').textContent='تم النسخ.'}catch(e){$('zMsg').textContent='تعذّر النسخ.'}});
+
+}
+</script>
+</body>
+</html>
